@@ -1,1 +1,1 @@
-Welcome to the MedicalShop wiki!
+Welcome to the MedicalShop wiki updated!
